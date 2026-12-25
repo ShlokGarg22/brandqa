@@ -1,0 +1,47 @@
+[
+  {
+    "id": "placement_crop_preview",
+    "area": "composition",
+    "name": "Placement crop check",
+    "definition": "A layout reused across placements can lose its focal point or important copy when reframed.",
+    "observable": "Check the product, headline and qualifying copy against the actual placement crop.",
+    "question": "Do essential elements survive the intended crop?",
+    "guidance": "Reposition the main elements for each required aspect ratio and inspect the platform preview.",
+    "example": "Keep the headline and product visible when adapting a square post to portrait.",
+    "validation": "Compare actual exported crops in the intended placements.",
+    "caution": "Use the platform's current preview for overlays and safe areas.",
+    "keywords": "crop placement square portrait social feed aspect ratio safe area poster story carousel",
+    "source_title": "Nielsen Norman Group: Visual design principles",
+    "source_url": "https://www.nngroup.com/articles/principles-visual-design/"
+  },
+  {
+    "id": "editorial_entry_point",
+    "area": "hierarchy",
+    "name": "Editorial entry point",
+    "definition": "A distinct title or lead block can establish an entry point on an information-dense page.",
+    "observable": "Compare the scale, spacing and contrast of the heading with charts, captions and supporting text.",
+    "question": "Which heading or figure has the strongest visible emphasis?",
+    "guidance": "Give the main title space and use consistent subheadings for supporting sections.",
+    "example": "Group a figure with its caption and keep both visually subordinate to the page title.",
+    "validation": "Ask reviewers to identify the subject after viewing a thumbnail for a few seconds.",
+    "caution": "Visual emphasis is an interpretation. Reader testing can check the proposed reading order.",
+    "keywords": "report brochure editorial cover title chart figure thumbnail typography headings grid",
+    "source_title": "Nielsen Norman Group: Visual hierarchy",
+    "source_url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/"
+  },
+  {
+    "id": "visible_demo_context",
+    "area": "creative_concept",
+    "name": "Product demonstration context",
+    "definition": "A visible use moment can give product copy a concrete context.",
+    "observable": "Check what the subject is doing and which product feature or message appears alongside it.",
+    "question": "Does the image show a use case the reader can connect to the message?",
+    "guidance": "Choose one clearly depicted example and align the caption with it.",
+    "example": "Show the serving scoop beside the product with its verified quantity stated in the caption.",
+    "validation": "Ask reviewers to describe the use shown and the associated product message.",
+    "caution": "A depicted action cannot establish performance, health effects or endorsement.",
+    "keywords": "demonstration use case product proof social lifestyle comparison how to narrative action",
+    "source_title": "Nielsen Norman Group: Visual design principles",
+    "source_url": "https://www.nngroup.com/articles/principles-visual-design/"
+  }
+]

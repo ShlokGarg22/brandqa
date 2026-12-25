@@ -1,0 +1,13 @@
+Pillow>=10.4,<13
+numpy>=1.26,<3
+opencv-python-headless>=4.10,<5
+paddlepaddle>=3.0,<4
+paddleocr>=3.0,<4
+openai>=1.50,<3
+pydantic>=2.8,<3
+python-dotenv>=1,<2
+fastapi>=0.115,<1
+httpx>=0.27,<1
+uvicorn>=0.30,<1
+python-multipart>=0.0.20,<1
+pypdfium2>=4.30,<6

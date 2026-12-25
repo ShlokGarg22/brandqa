@@ -1,0 +1,12 @@
+.visual-switch,.visual-pager {display:flex;align-items:center;justify-content:center;gap:6px;padding:6px;flex-wrap:wrap}
+.visual-switch button,.visual-pager button {font-family:inherit;line-height:1.3;font-size:14px;font-weight:600;color:#274d43;padding:8px 12px;border-radius:8px;border:0;background:#edf3ef;cursor:pointer}
+.visual-switch button[aria-pressed=true]{background:#19493d;color:white}
+.visual-pager button:disabled{opacity:.45;cursor:default}
+.studio-page .image-canvas img.visual-map{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;pointer-events:none}
+.image-canvas .visual-box{position:absolute;background:#ffba261c;border:1px solid #e98300;padding:0;cursor:pointer;border-radius:2px}
+.visual-box:is([aria-pressed=true],:focus-visible,:hover){background:#ffba2640;outline:2px solid #fff;box-shadow:0 0 0 4px #9b3700;z-index:2}
+.visual-note{padding:10px 16px;color:#30473e;font-size:15px;line-height:1.5;background:#fff;overflow-wrap:anywhere}
+.visual-note strong{display:block;margin-bottom:4px}
+.visual-note i{display:inline-block;width:72px;height:10px;border-radius:6px;background:linear-gradient(90deg,#28134d,#bc3754,#fa8d0a,#fcffa4)}
+.visual-pager{justify-content:space-between;padding:0 0 8px}
+

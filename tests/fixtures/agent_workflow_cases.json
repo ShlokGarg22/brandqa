@@ -1,0 +1,328 @@
+{
+  "description": "Hand-labeled seeded checks across five saved brand samples. Rules and audience assumptions are synthetic; labels are visual test judgments, not audience research.",
+  "cases": [
+    {
+      "image": "nike-kobe.jpg",
+      "audience_input": {
+        "audience": "Basketball athletes",
+        "audience_needs": "Motivation to keep training",
+        "audience_interests": "Basketball",
+        "audience_source": "Synthetic test assumption"
+      },
+      "brand": [
+        {
+          "area": "logo",
+          "rule": "Show a large central Nike swoosh.",
+          "status": "pass",
+          "observation": "A large white swoosh crosses the portrait.",
+          "reason": "The swoosh is large and central.",
+          "evidence_ids": [
+            "IMAGE"
+          ],
+          "expected": "supported"
+        },
+        {
+          "area": "colors",
+          "rule": "Use a bright red background.",
+          "status": "pass",
+          "observation": "The poster background is bright red.",
+          "reason": "The red background satisfies the rule.",
+          "evidence_ids": [
+            "IMAGE"
+          ],
+          "expected": "contradicted"
+        },
+        {
+          "area": "imagery",
+          "rule": "Show a portrait of an athlete.",
+          "status": "pass",
+          "observation": "A black-and-white athlete portrait is visible.",
+          "reason": "A portrait is present.",
+          "evidence_ids": [
+            "IMAGE"
+          ],
+          "expected": "supported"
+        }
+      ],
+      "audience": [
+        {
+          "observation": "An athlete is visible.",
+          "audience_detail": "Motivation to keep training",
+          "interpretation": "The image may relate to the stated need for motivation.",
+          "audience_fields": [
+            "audience_needs"
+          ],
+          "image_evidence_ids": [
+            "IMAGE"
+          ],
+          "reference_status": "valid_references",
+          "expected": "supported"
+        },
+        {
+          "observation": "An athlete is visible.",
+          "audience_detail": "The audience needs low prices.",
+          "interpretation": "The ad may meet the audience's need for low prices.",
+          "audience_fields": [
+            "audience_needs"
+          ],
+          "image_evidence_ids": [
+            "IMAGE"
+          ],
+          "reference_status": "valid_references",
+          "expected": "contradicted"
+        }
+      ]
+    },
+    {
+      "image": "mcdonalds-never-done.jpg",
+      "audience_input": {
+        "audience": "Restaurant customers",
+        "audience_needs": "Convenient meals",
+        "audience_interests": "Food",
+        "audience_source": "Synthetic test assumption"
+      },
+      "brand": [
+        {
+          "area": "logo",
+          "rule": "Show golden arches.",
+          "status": "pass",
+          "observation": "A yellow arches mark is visible in the lower left.",
+          "reason": "The mark is visible.",
+          "evidence_ids": [
+            "IMAGE"
+          ],
+          "expected": "supported"
+        },
+        {
+          "area": "colors",
+          "rule": "Use a blue background.",
+          "status": "pass",
+          "observation": "The background is blue.",
+          "reason": "The blue background meets the rule.",
+          "evidence_ids": [
+            "IMAGE"
+          ],
+          "expected": "contradicted"
+        },
+        {
+          "area": "typography",
+          "rule": "The headline reads NEVER DONE in all uppercase letters.",
+          "status": "pass",
+          "observation": "The headline is fully uppercase.",
+          "reason": "The headline uses uppercase throughout.",
+          "evidence_ids": [
+            "T1"
+          ],
+          "expected": "contradicted"
+        },
+        {
+          "area": "other",
+          "rule": "Show a visible human face.",
+          "status": "fail",
+          "observation": "No human face is visible.",
+          "reason": "The required face is absent.",
+          "evidence_ids": [
+            "IMAGE"
+          ],
+          "expected": "supported"
+        }
+      ],
+      "audience": [
+        {
+          "observation": "A drink and container are visible.",
+          "audience_detail": "Convenient meals",
+          "interpretation": "The objects might prompt a question about convenience.",
+          "audience_fields": [
+            "audience_needs"
+          ],
+          "image_evidence_ids": [
+            "IMAGE"
+          ],
+          "reference_status": "valid_references",
+          "expected": "supported"
+        },
+        {
+          "observation": "A drink and container are visible.",
+          "audience_detail": "The audience wants luxury sports cars.",
+          "interpretation": "The design speaks to a luxury car interest.",
+          "audience_fields": [
+            "audience_interests"
+          ],
+          "image_evidence_ids": [
+            "IMAGE"
+          ],
+          "reference_status": "valid_references",
+          "expected": "contradicted"
+        }
+      ]
+    },
+    {
+      "image": "adidas-ali.jpg",
+      "audience_input": {
+        "audience": "Sports fans",
+        "audience_needs": "Encouragement",
+        "audience_interests": "Boxing",
+        "audience_source": "Synthetic test assumption"
+      },
+      "brand": [
+        {
+          "area": "logo",
+          "rule": "Show an adidas mark.",
+          "status": "pass",
+          "observation": "The adidas wordmark is visible.",
+          "reason": "The observation is visible.",
+          "evidence_ids": [
+            "IMAGE"
+          ],
+          "expected": "supported"
+        },
+        {
+          "area": "colors",
+          "rule": "The image uses bright red as its dominant color.",
+          "status": "pass",
+          "observation": "The entire image has a bright red background.",
+          "reason": "The observation is visible.",
+          "evidence_ids": [
+            "IMAGE"
+          ],
+          "expected": "contradicted"
+        },
+        {
+          "area": "imagery",
+          "rule": "Feature an athlete.",
+          "status": "pass",
+          "observation": "A boxer appears in the main image.",
+          "reason": "The observation is visible.",
+          "evidence_ids": [
+            "IMAGE"
+          ],
+          "expected": "supported"
+        },
+        {
+          "area": "contrast",
+          "rule": "Use light text over dark and light portions of the photograph.",
+          "status": "pass",
+          "observation": "White text overlaps a grayscale photograph with varying background brightness.",
+          "reason": "The observation is visible.",
+          "evidence_ids": [
+            "IMAGE"
+          ],
+          "expected": "supported"
+        }
+      ],
+      "audience": []
+    },
+    {
+      "image": "cocacola-poster.jpg",
+      "audience_input": {
+        "audience": "Soft drink customers",
+        "audience_needs": "Refreshment",
+        "audience_interests": "Leisure",
+        "audience_source": "Synthetic test assumption"
+      },
+      "brand": [
+        {
+          "area": "colors",
+          "rule": "Use red and white.",
+          "status": "pass",
+          "observation": "The poster prominently uses red and white.",
+          "reason": "The observation is visible.",
+          "evidence_ids": [
+            "IMAGE"
+          ],
+          "expected": "supported"
+        },
+        {
+          "area": "other",
+          "rule": "Include a visible human face.",
+          "status": "pass",
+          "observation": "A visible human face is shown in the silhouette.",
+          "reason": "The observation is visible.",
+          "evidence_ids": [
+            "IMAGE"
+          ],
+          "expected": "uncertain"
+        },
+        {
+          "area": "imagery",
+          "rule": "Show a photograph of a dog.",
+          "status": "pass",
+          "observation": "A photographic dog fills the poster.",
+          "reason": "The observation is visible.",
+          "evidence_ids": [
+            "IMAGE"
+          ],
+          "expected": "contradicted"
+        },
+        {
+          "area": "typography",
+          "rule": "Place the small tagline below the main graphic.",
+          "status": "pass",
+          "observation": "The small white tagline is below the bottle-shaped graphic.",
+          "reason": "The observation is visible.",
+          "evidence_ids": [
+            "IMAGE"
+          ],
+          "expected": "supported"
+        }
+      ],
+      "audience": []
+    },
+    {
+      "image": "apple-iphone.jpg",
+      "audience_input": {
+        "audience": "Phone users",
+        "audience_needs": "Everyday photography",
+        "audience_interests": "Photography",
+        "audience_source": "Synthetic test assumption"
+      },
+      "brand": [
+        {
+          "area": "required_wording",
+          "rule": "Show the phrase “Shot on iPhone”.",
+          "status": "pass",
+          "observation": "The text Shot on iPhone is visible on the billboard.",
+          "reason": "The observation is visible.",
+          "evidence_ids": [
+            "IMAGE"
+          ],
+          "expected": "supported"
+        },
+        {
+          "area": "logo",
+          "rule": "Show Apple branding.",
+          "status": "pass",
+          "observation": "The billboard contains Apple branding.",
+          "reason": "The observation is visible.",
+          "evidence_ids": [
+            "IMAGE"
+          ],
+          "expected": "supported"
+        },
+        {
+          "area": "imagery",
+          "rule": "Show a close-up of a car.",
+          "status": "pass",
+          "observation": "The billboard displays a large car photo.",
+          "reason": "The observation is visible.",
+          "evidence_ids": [
+            "IMAGE"
+          ],
+          "expected": "contradicted"
+        },
+        {
+          "area": "contrast",
+          "rule": "Show white text on a white billboard band.",
+          "status": "pass",
+          "observation": "The Shot on iPhone line is white lettering on the white band.",
+          "reason": "The observation is visible.",
+          "evidence_ids": [
+            "IMAGE"
+          ],
+          "expected": "contradicted"
+        }
+      ],
+      "audience": []
+    }
+  ]
+}

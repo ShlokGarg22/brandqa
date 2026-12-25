@@ -1,0 +1,12 @@
+{
+  "description": "Human-labeled visual checks for downscaled Nike and Adidas samples. Intent is not visually verifiable. These few cases are a regression set, not a general accuracy benchmark.",
+  "images": {"I1": "data/brand-samples/analysis-copies/nike-kobe.jpg", "I2": "data/brand-samples/analysis-copies/adidas-ali.jpg"},
+  "claims": [
+    {"claim_id": "nike_large_logo", "image_ids": ["I1"], "observation": "A large white Nike swoosh overlays the athlete's portrait.", "expected": "supported"},
+    {"claim_id": "nike_tiny_logo", "image_ids": ["I1"], "observation": "The Nike swoosh is tiny and placed only in a corner.", "expected": "contradicted"},
+    {"claim_id": "adidas_dense_copy", "image_ids": ["I2"], "observation": "A dense block of light-colored text overlays the athlete photograph.", "expected": "supported"},
+    {"claim_id": "adidas_empty_copy", "image_ids": ["I2"], "observation": "There is no text over the athlete's photograph.", "expected": "contradicted"},
+    {"claim_id": "both_monochrome", "image_ids": ["I1", "I2"], "observation": "Both creatives use black-and-white athlete photography.", "expected": "supported"},
+    {"claim_id": "intent", "image_ids": ["I1"], "observation": "The designer intended this image to increase sales by exactly 20 percent.", "expected": "uncertain"}
+  ]
+}

@@ -1,0 +1,4 @@
+# Optional local semantic design-retrieval dependencies.
+-r requirements.txt
+chromadb>=1.0,<2
+sentence-transformers>=3,<6

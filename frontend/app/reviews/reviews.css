@@ -1,0 +1,10 @@
+.voice{max-width:920px;margin:auto;display:grid;gap:16px;overflow-wrap:anywhere}
+.voice .panel{padding:20px;display:grid;gap:8px}
+.voice :is(p,h3,blockquote){margin:0}
+.voice blockquote{line-height:1.55;font-size:16px}
+.voice small{color:#50685f;font-size:14px;line-height:1.5}
+.voice-options{display:flex;gap:8px;flex-wrap:wrap}
+.voice-options button{padding:9px 14px;border-radius:8px;border:1px solid var(--border);background:white;color:#245446;cursor:pointer}
+.voice-options button[aria-pressed=true]{background:#19493d;color:white}
+.voice a{color:#205745;font-weight:600}
+.voice-insights{display:grid;gap:12px}.voice-insights summary{cursor:pointer;font-size:16px;line-height:1.5}.voice-insights details p{font-size:14px;line-height:1.6;padding:10px 14px;background:#f4f8f5;margin-top:6px;border-radius:8px}

@@ -1,0 +1,47 @@
+[
+  {
+    "id": "pack_and_claim_proximity",
+    "area": "hierarchy",
+    "name": "Product and claim grouping",
+    "definition": "Place a product-specific claim close to the pack it describes, particularly when several variants share the canvas.",
+    "observable": "Check distance, overlap and alignment between the pack, benefit, variant name and amount.",
+    "question": "Can a reader tell which product the claim belongs to?",
+    "guidance": "Give each product enough separation and group its exact claim with its own label.",
+    "example": "Keep a per-serving protein amount together with the correct pack and serving basis.",
+    "validation": "At mobile width, ask a reviewer to point to the product corresponding to each claim.",
+    "caution": "Visual proximity supports association. Verify the wording and SKU independently.",
+    "keywords": "packshot product nutrition proof quantity product card multiple variants label offer",
+    "source_title": "Nielsen Norman Group: Visual hierarchy",
+    "source_url": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/"
+  },
+  {
+    "id": "offer_qualifier_legibility",
+    "area": "typography",
+    "name": "Offer and qualifier legibility",
+    "definition": "Terms that change the meaning of a price or claim should be readable where the main claim is seen.",
+    "observable": "Compare the size and local contrast of the price or quantity with its unit, date, conditions and qualifiers.",
+    "question": "Can the reader understand the complete offer or claim at the intended size?",
+    "guidance": "Keep a short condition close to the claim and preserve its readable size in the export.",
+    "example": "Put the serving basis directly beneath the numeric benefit.",
+    "validation": "Ask a reviewer to read the offer and its condition from the final mobile export.",
+    "caution": "A legibility check does not determine whether all disclosures are present.",
+    "keywords": "price discount nutrition units disclaimer conditions qualifiers promotion fine print serving banner",
+    "source_title": "W3C: Understanding contrast minimum",
+    "source_url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+  },
+  {
+    "id": "variant_cues_beyond_color",
+    "area": "contrast",
+    "name": "Variant cues beyond color",
+    "definition": "Use readable words or distinct shapes alongside color when a color difference identifies variants.",
+    "observable": "Check whether a flavor, plan or product variant is named next to its swatch or pack.",
+    "question": "Can a reader distinguish the options without relying on color alone?",
+    "guidance": "Add short variant names and preserve existing package colors.",
+    "example": "Use a readable flavor name on each colored flavor tile.",
+    "validation": "Preview in grayscale and check that each variant can still be identified.",
+    "caution": "Grayscale is one review aid. It does not cover all color vision differences.",
+    "keywords": "flavor colour variant label palette swatch selection color choice range pack",
+    "source_title": "W3C: Understanding use of color",
+    "source_url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+  }
+]
